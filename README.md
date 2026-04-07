@@ -2,6 +2,16 @@
 
 A functional Minimum Viable Product (MVP) of a Q&A system for the EDI Hub+ Resource Centre. This project helps users discover EDI resources, case studies, and toolkits via structured metadata filtering and AI-powered Content RAG (Retrieval-Augmented Generation).
 
+## Visual Demo
+
+### 1. Metadata Discovery Mode
+Efficiently filter resources by sector, theme, or author using natural language.
+![Metadata Mode Demo](METADATA.png)
+
+### 2. Content RAG Mode
+Ask complex questions and receive grounded answers synthesized directly from the source documents with full citations.
+![RAG Mode Demo](RAG.png)
+
 ## Features
 
 This system runs entirely locally, utilizing local LLMs and vector embeddings to avoid API costs and prioritize data privacy.
