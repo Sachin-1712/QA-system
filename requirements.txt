@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+pydantic
+beautifulsoup4
+trafilatura
+pypdf
+requests
+faiss-cpu
+numpy
+python-dotenv

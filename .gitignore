@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.DS_Store
+.env
+
+# If you want to force rebuilding vector DBs locally instead of pushing to repo, uncomment these:
+# data/vector_index.faiss
+# data/chunks.json
